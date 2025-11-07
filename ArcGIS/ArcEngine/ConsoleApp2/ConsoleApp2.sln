@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32510.428
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp2", "ConsoleApp2.csproj", "{1A047F82-9C29-4A63-AC64-D737736E19C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AeUtils", "D:\Git\GitHub\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\AeUtils\AeUtils.csproj", "{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommonUtils", "D:\Git\GitHub\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\CommonUtils\CommonUtils.csproj", "{7D5BB4F1-1CA1-487D-86E4-148621250633}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestFeaClsToFeaCls", "..\TestFeaClsToFeaCls\TestFeaClsToFeaCls.csproj", "{5798A5F2-D01E-424C-993B-35335E743D1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AoUtils", "..\..\..\Git\ZTGEO\inputoutputtools\PublicFunctionDev\AoUtils\AoUtils.csproj", "{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GpProcessor", "..\..\..\Git\ZTGEO\inputoutputtools\PublicFunctionDev\GpProcessor\GpProcessor.csproj", "{7FFC8F87-D585-4454-B413-2F172FC2F697}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A047F82-9C29-4A63-AC64-D737736E19C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A047F82-9C29-4A63-AC64-D737736E19C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A047F82-9C29-4A63-AC64-D737736E19C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A047F82-9C29-4A63-AC64-D737736E19C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A4E48219-0698-489B-A0FE-8801F48A38ED}
+	EndGlobalSection
+EndGlobal

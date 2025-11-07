@@ -1,0 +1,16 @@
+操作时间（20251106154927）：--------------------------------------------开始删除--------------------------------------------
+操作时间（20251106154927）： 执行命令:C:\Python27\ArcGIS10.2\python.exe "H:\WorkFiles\ZTGEO\GPTools\delete_fast_v2.py" "D:\Coding\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\c05ba80c800b4e8da602c1b5eb81e402Tmp.sde\JTTDSYQ_2024_BF" "QXDM='320582'"
+操作时间（20251106155154）： 输出:Processing...
+Input: D:\Coding\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\c05ba80c800b4e8da602c1b5eb81e402Tmp.sde\JTTDSYQ_2024_BF
+WHERE: QXDM='320582'
+Found: 30104 features
+Deleting...
+Deleted: 30104 features
+Time: 140.89 seconds
+Speed: 213 features/second
+Done!
+
+操作时间（20251106155154）： === Python脚本执行成功 === 
+操作时间（20251106155154）：执行成功
+操作时间（20251106155154）：耗时：0:2:27
+操作时间（20251106155154）：--------------------------------------------删除结束--------------------------------------------
