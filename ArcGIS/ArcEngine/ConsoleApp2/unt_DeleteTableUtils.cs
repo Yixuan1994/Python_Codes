@@ -14,6 +14,13 @@ namespace ConsoleApp2
 
         private int m_RollbackSize = 1000;
 
+        public bool DeleteAllFea(IFeatureClass fc, string sSQLExpress)
+        {
+            ITable table = fc as ITable;
+            table.DeleteSearchedRows(new QueryFilter() { WhereClause = sSQLExpress });
+            return true;
+        }
+
         public bool DeleteFea(IFeatureClass fc, string sQXDM)
         {
             string fcName = fc.AliasName;
@@ -76,7 +83,8 @@ namespace ConsoleApp2
             ITable table = fc as ITable;
             // 创建查询过滤器，只查询OID字段（效率关键）
             //IQueryFilter queryFilter = new QueryFilterClass() { SubFields = table.OIDFieldName, WhereClause = $"{qxdmFld} IS NULL OR {qxdmFld} = '' OR pch = '{sBatchID}'" };
-            IQueryFilter queryFilter = new QueryFilterClass() { SubFields = table.OIDFieldName, WhereClause = $"qxdm = '{QXDM}'" };
+            string sWhereClause = string.IsNullOrEmpty(QXDM) || QXDM.Equals("1=1") ? "1=1" : $"qxdm = '{QXDM}'";
+            IQueryFilter queryFilter = new QueryFilterClass() { SubFields = table.OIDFieldName, WhereClause = sWhereClause };
             // 通过ITable查询，返回ICursor（纯属性游标）
             ICursor cursor = table.Search(queryFilter, false);
             try

@@ -11,5 +11,9 @@ namespace TestFeaClsToFeaCls
         public const string CONVERT_LOG = "调用ConverstFeatureClass";
 
         public const string FEACLS_TO_FEACLS_LOG = "调用FeatureClassToFeatureClass";
+
+        public const string APPEND_LOG = "调用AppendGP";
+
+        public const string LOAD_LOG = "调用Load";
     }
 }

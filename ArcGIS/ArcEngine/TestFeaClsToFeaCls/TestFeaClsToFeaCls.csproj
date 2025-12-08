@@ -40,12 +40,29 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Windows\assembly\GAC_32\ESRI.ArcGIS.ADF.Connection.Local\10.2.0.0__8fc3cc631e44ad86\ESRI.ArcGIS.ADF.Connection.Local.dll</HintPath>
     </Reference>
+    <Reference Include="ESRI.ArcGIS.Catalog, Version=10.2.0.0, Culture=neutral, PublicKeyToken=8fc3cc631e44ad86, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\ESRI.ArcGIS.Catalog\10.2.0.0__8fc3cc631e44ad86\ESRI.ArcGIS.Catalog.dll</HintPath>
+    </Reference>
     <Reference Include="ESRI.ArcGIS.ConversionTools, Version=10.2.0.0, Culture=neutral, PublicKeyToken=8fc3cc631e44ad86, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Windows\assembly\GAC_MSIL\ESRI.ArcGIS.ConversionTools\10.2.0.0__8fc3cc631e44ad86\ESRI.ArcGIS.ConversionTools.dll</HintPath>
     </Reference>
+    <Reference Include="ESRI.ArcGIS.DataManagementTools, Version=10.2.0.0, Culture=neutral, PublicKeyToken=8fc3cc631e44ad86, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\ESRI.ArcGIS.DataManagementTools\10.2.0.0__8fc3cc631e44ad86\ESRI.ArcGIS.DataManagementTools.dll</HintPath>
+    </Reference>
     <Reference Include="ESRI.ArcGIS.Display, Version=10.2.0.0, Culture=neutral, PublicKeyToken=8fc3cc631e44ad86">
       <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="ESRI.ArcGIS.Editor, Version=10.2.0.0, Culture=neutral, PublicKeyToken=8fc3cc631e44ad86">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="ESRI.ArcGIS.EditorExt, Version=10.2.0.0, Culture=neutral, PublicKeyToken=8fc3cc631e44ad86, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\ESRI.ArcGIS.EditorExt\10.2.0.0__8fc3cc631e44ad86\ESRI.ArcGIS.EditorExt.dll</HintPath>
     </Reference>
     <Reference Include="ESRI.ArcGIS.Geodatabase, Version=10.2.0.0, Culture=neutral, PublicKeyToken=8fc3cc631e44ad86, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
@@ -99,6 +116,7 @@
     <Compile Include="unt_ConstDef.cs" />
     <Compile Include="unt_ConvertFeaClsUtils.cs" />
     <Compile Include="unt_GpRunner.cs" />
+    <Compile Include="unt_LoadFeaturesUtils.cs" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -122,19 +140,19 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\..\Git\GitHub\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\AeUtils\AeUtils.csproj">
+    <ProjectReference Include="..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\AeUtils\AeUtils.csproj">
       <Project>{52e18f25-6354-482a-b5ac-da2b8e34dab0}</Project>
       <Name>AeUtils</Name>
     </ProjectReference>
-    <ProjectReference Include="..\..\..\Git\GitHub\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\CommonUtils\CommonUtils.csproj">
-      <Project>{7d5bb4f1-1ca1-487d-86e4-148621250633}</Project>
-      <Name>CommonUtils</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\..\..\Git\ZTGEO\inputoutputtools\PublicFunctionDev\AoUtils\AoUtils.csproj">
+    <ProjectReference Include="..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\AoUtils\AoUtils.csproj">
       <Project>{5db0abf7-3978-4ac1-913a-b2572fe2fbee}</Project>
       <Name>AoUtils</Name>
     </ProjectReference>
-    <ProjectReference Include="..\..\..\Git\ZTGEO\inputoutputtools\PublicFunctionDev\GpProcessor\GpProcessor.csproj">
+    <ProjectReference Include="..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\CommonUtils\CommonUtils.csproj">
+      <Project>{7d5bb4f1-1ca1-487d-86e4-148621250633}</Project>
+      <Name>CommonUtils</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\GpProcessor\GpProcessor.csproj">
       <Project>{7ffc8f87-d585-4454-b413-2f172fc2f697}</Project>
       <Name>GpProcessor</Name>
     </ProjectReference>

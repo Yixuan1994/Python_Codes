@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32510.428
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestFeaClsToFeaCls", "TestFeaClsToFeaCls.csproj", "{5798A5F2-D01E-424C-993B-35335E743D1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AeUtils", "..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\AeUtils\AeUtils.csproj", "{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AoUtils", "..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\AoUtils\AoUtils.csproj", "{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommonUtils", "..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\CommonUtils\CommonUtils.csproj", "{7D5BB4F1-1CA1-487D-86E4-148621250633}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GpProcessor", "..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\GpProcessor\GpProcessor.csproj", "{7FFC8F87-D585-4454-B413-2F172FC2F697}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DlgUtils", "..\..\..\..\.Net_Projects\Winform\ZTGEO_prjs\PublicFunctionDev\DlgUtils\DlgUtils.csproj", "{3B579F81-E042-4417-9587-87868FDC3257}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5798A5F2-D01E-424C-993B-35335E743D1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52E18F25-6354-482A-B5AC-DA2B8E34DAB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DB0ABF7-3978-4AC1-913A-B2572FE2FBEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D5BB4F1-1CA1-487D-86E4-148621250633}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FFC8F87-D585-4454-B413-2F172FC2F697}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B579F81-E042-4417-9587-87868FDC3257}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B579F81-E042-4417-9587-87868FDC3257}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B579F81-E042-4417-9587-87868FDC3257}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B579F81-E042-4417-9587-87868FDC3257}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07B87FBC-6B88-4718-9847-2D927731BCB6}
+	EndGlobalSection
+EndGlobal

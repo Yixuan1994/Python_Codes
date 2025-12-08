@@ -1,0 +1,51 @@
+Executing: AppendTool H:\WorkFiles\ZTGEO\江苏地籍数据库建设项目\测试汇交包数据\DjhjPrj\DjhjProject\DjhjProject.gdb\ZD_JSYDSYQ_DB "Database Connections\Connection to localhost.sde\BDC_DJGL.BDC_DJGL\BDC_DJGL.ZD_JSYDSYQ_DB" # true
+Start Time: Fri Nov 07 10:57:34 2025
+Running script AppendTool...
+Building field map...
+Mapped 90 attribute fields.
+Starting append...
+Source feature count: 900661
+Progress: 25000/900661 (2.8%) - Speed: 1008 feats/sec
+Progress: 50000/900661 (5.6%) - Speed: 1144 feats/sec
+Progress: 75000/900661 (8.3%) - Speed: 1187 feats/sec
+Progress: 100000/900661 (11.1%) - Speed: 1218 feats/sec
+Progress: 125000/900661 (13.9%) - Speed: 1237 feats/sec
+Progress: 150000/900661 (16.7%) - Speed: 1244 feats/sec
+Progress: 175000/900661 (19.4%) - Speed: 1228 feats/sec
+Progress: 200000/900661 (22.2%) - Speed: 1239 feats/sec
+Progress: 225000/900661 (25.0%) - Speed: 1253 feats/sec
+Progress: 250000/900661 (27.8%) - Speed: 1257 feats/sec
+Progress: 275000/900661 (30.5%) - Speed: 1263 feats/sec
+Progress: 300000/900661 (33.3%) - Speed: 1268 feats/sec
+Progress: 325000/900661 (36.1%) - Speed: 1266 feats/sec
+Progress: 350000/900661 (38.9%) - Speed: 1270 feats/sec
+Progress: 375000/900661 (41.6%) - Speed: 1272 feats/sec
+Progress: 400000/900661 (44.4%) - Speed: 1274 feats/sec
+Progress: 425000/900661 (47.2%) - Speed: 1277 feats/sec
+Progress: 450000/900661 (50.0%) - Speed: 1275 feats/sec
+Progress: 475000/900661 (52.7%) - Speed: 1277 feats/sec
+Progress: 500000/900661 (55.5%) - Speed: 1277 feats/sec
+Progress: 525000/900661 (58.3%) - Speed: 1278 feats/sec
+Progress: 550000/900661 (61.1%) - Speed: 1280 feats/sec
+Progress: 575000/900661 (63.8%) - Speed: 1280 feats/sec
+Progress: 600000/900661 (66.6%) - Speed: 1281 feats/sec
+Progress: 625000/900661 (69.4%) - Speed: 1280 feats/sec
+Progress: 650000/900661 (72.2%) - Speed: 1281 feats/sec
+Progress: 675000/900661 (74.9%) - Speed: 1280 feats/sec
+Progress: 700000/900661 (77.7%) - Speed: 1281 feats/sec
+Progress: 725000/900661 (80.5%) - Speed: 1281 feats/sec
+Progress: 750000/900661 (83.3%) - Speed: 1282 feats/sec
+Progress: 775000/900661 (86.0%) - Speed: 1283 feats/sec
+Progress: 800000/900661 (88.8%) - Speed: 1282 feats/sec
+Progress: 825000/900661 (91.6%) - Speed: 1283 feats/sec
+Progress: 850000/900661 (94.4%) - Speed: 1283 feats/sec
+Progress: 875000/900661 (97.2%) - Speed: 1283 feats/sec
+Progress: 900000/900661 (99.9%) - Speed: 1277 feats/sec
+Successfully appended 900661 features.
+==================================================
+Append Complete!
+Appended Features: 900661
+Total Time: 706.00 seconds
+Average Speed: 1276 feats/sec
+Completed script AppendTool...
+Succeeded at Fri Nov 07 11:09:20 2025 (Elapsed Time: 11 minutes 46 seconds)

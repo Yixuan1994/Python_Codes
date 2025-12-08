@@ -20,7 +20,8 @@ def main():
     
     arcpy.AddMessage("Processing...")
     arcpy.AddMessage("Input: " + input_fc)
-    arcpy.AddMessage("WHERE: " + where_sql)
+    if arcpy.Exists(input_fc):
+        arcpy.AddMessage("WHERE: " + where_sql)
     
     start_time = time.time()
     

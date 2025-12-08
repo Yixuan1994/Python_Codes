@@ -1,0 +1,45 @@
+操作时间（20251107155638）：--------------------------------------------开始删除--------------------------------------------
+操作时间（20251107155638）： 执行命令:C:\Python27\ArcGIS10.2\python.exe "H:\WorkFiles\ZTGEO\GPTools\delete_fast_v2.py" "D:\Git\GitHub\Python_Codes\ArcGIS\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\e31a016b27dc4e718e3bb93e433c6261Tmp.sde\JTTDSYQ_2024_BF" "1=1'"
+操作时间（20251107155638）： 错误:C:\Python27\ArcGIS10.2\python.exe: can't open file 'H:\WorkFiles\ZTGEO\GPTools\delete_fast_v2.py': [Errno 2] No such file or directory
+
+操作时间（20251107155638）：=== Python脚本执行失败，退出码: 2 ===
+操作时间（20251107155638）：执行失败
+操作时间（20251107155638）：耗时：0:0:0
+操作时间（20251107155638）：--------------------------------------------删除结束--------------------------------------------
+操作时间（20251107155745）：--------------------------------------------开始删除--------------------------------------------
+操作时间（20251107155745）： 执行命令:C:\Python27\ArcGIS10.2\python.exe "D:\Git\GitHub\Python_Codes\ArcGIS\arcpy\DeleteFeatures\delete_fast_v2.py" "D:\Git\GitHub\Python_Codes\ArcGIS\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\df1c6bfe76424e81a5a7051efb15bcb4Tmp.sde\JTTDSYQ_2024_BF" "1=1'"
+操作时间（20251107155800）： 输出:Processing...
+Input: D:\Git\GitHub\Python_Codes\ArcGIS\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\df1c6bfe76424e81a5a7051efb15bcb4Tmp.sde\JTTDSYQ_2024_BF
+WHERE: 1=1'
+ERROR 000230: Failed selecting with 1=1'
+Failed to execute (MakeFeatureLayer).
+
+
+操作时间（20251107155800）： 错误:db_sda_prepare_stmt: Error parsing SQL statement: SELECT  OBJECTID_1,  BSM,  YSDM,  ZDDM,  BDCDYH,  ZDTZM,  ZL,  DJ,  QLLX,  QLXZ,  QLSDFS,  DJH,  DAH,  BZ,  ZT,  YDYHFL,  DKBM,  ZDT,  YT,  SHAPE_LENG,  ZDMJ,  JG,  JZMD,  RJL,  JZXG,  MJDW,  GHYTMC,  JGDW,  QXDM,  TFH,  ZDSZD,  ZDSZX,  ZDSZN,  ZDSZB,  OBJECTID,  QLRMC,  FQXZQDM,  GXSJ,  RKSJ,  1 SHAPE, JTTDSYQ_2024_BF.SHAPE.area,  JTTDSYQ_2024_BF.SHAPE.len,  JTTDSYQ_2024_BF.SHAPE.points,JTTDSYQ_2024_BF.SHAPE.numpts,JTTDSYQ_2024_BF.SHAPE.entity,JTTDSYQ_2024_BF.SHAPE.minx,JTTDSYQ_2024_BF.SHAPE.miny,JTTDSYQ_2024_BF.SHAPE.maxx,JTTDSYQ_2024_BF.SHAPE.maxy,JTTDSYQ_2024_BF.rowid   FROM  TEST_BDCDJ2.JTTDSYQ_2024_BF JTTDSYQ_2024_BF  WHERE (1=1').
+
+db_stream_prepare_stmt::db_sda_prepare_stmt: OCIStmtPrepare Error (0).
+
+
+操作时间（20251107155800）：=== Python脚本执行失败，退出码: 1 ===
+操作时间（20251107155800）：执行失败
+操作时间（20251107155800）：耗时：0:0:14
+操作时间（20251107155800）：--------------------------------------------删除结束--------------------------------------------
+操作时间（20251107160154）：--------------------------------------------开始删除--------------------------------------------
+操作时间（20251107160154）： 执行命令:C:\Python27\ArcGIS10.2\python.exe "D:\Git\GitHub\Python_Codes\ArcGIS\arcpy\DeleteFeatures\delete_features_cursor.py" "D:\Git\GitHub\Python_Codes\ArcGIS\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\2b4421ce8b7c4957a90e9a49e6700592Tmp.sde\JTTDSYQ_2024_BF" "1=1'"
+操作时间（20251107160201）： 输出:Processing: D:\Git\GitHub\Python_Codes\ArcGIS\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\2b4421ce8b7c4957a90e9a49e6700592Tmp.sde\JTTDSYQ_2024_BF
+WHERE: 1=1'
+Error validating WHERE clause: Underlying DBMS error [TEST_BDCDJ2.JTTDSYQ_2024_BF][STATE_ID = 8]
+
+操作时间（20251107160201）： 错误:db_sda_prepare_stmt: Error parsing SQL statement: SELECT  OBJECTID_1  FROM  TEST_BDCDJ2.JTTDSYQ_2024_BF  WHERE (1=1').
+
+db_stream_prepare_stmt::db_sda_prepare_stmt: OCIStmtPrepare Error (0).
+
+
+操作时间（20251107160201）：=== Python脚本执行失败，退出码: 1 ===
+操作时间（20251107160201）：执行失败
+操作时间（20251107160201）：耗时：0:0:6
+操作时间（20251107160201）：--------------------------------------------删除结束--------------------------------------------
+操作时间（20251107161119）：--------------------------------------------开始删除--------------------------------------------
+操作时间（20251107161119）： 执行命令:C:\Python27\ArcGIS10.2\python.exe "D:\Git\GitHub\Python_Codes\ArcGIS\arcpy\DeleteFeatures\delete_features_cursor.py" "D:\Git\GitHub\Python_Codes\ArcGIS\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\082aa792c731421192c2c29f419494b1Tmp.sde\JTTDSYQ_2024_BF" "1=1"
+操作时间（20251107162930）：--------------------------------------------开始删除--------------------------------------------
+操作时间（20251107162930）： 执行命令:C:\Python27\ArcGIS10.2\python.exe "D:\Git\GitHub\Python_Codes\ArcGIS\arcpy\DeleteFeatures\delete_features_cursor.py" "D:\Git\GitHub\Python_Codes\ArcGIS\ArcEngine\ConsoleApp2\bin\Debug\tmp\sdeTmp\7f9e5ec02d574a938d853f3a5ef59c5bTmp.sde\JTTDSYQ_2024_BF" "1=1"

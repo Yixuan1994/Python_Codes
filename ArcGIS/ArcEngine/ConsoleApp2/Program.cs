@@ -32,22 +32,22 @@ namespace ConsoleApp2
                 try
                 {
                     Console.WriteLine("获取工作空间......");
-                    IWorkspace pWks = ZtGeo.AeUtils.WorkspaceUtils.OpenSdeWorkspace("172.18.2.50",
-                                                                                    "sde:oracle11g:172.18.2.50/orcl",
-                                                                                    "BDCDJ",
-                                                                                    "Jszrzy_2023001",
-                                                                                    "SDE.DEFAULT");
+                    //IWorkspace pWks = ZtGeo.AeUtils.WorkspaceUtils.OpenSdeWorkspace("172.18.2.50",
+                    //                                                                "sde:oracle11g:172.18.2.50/orcl",
+                    //                                                                "BDCDJ",
+                    //                                                                "Jszrzy_2023001",
+                    //                                                                "SDE.DEFAULT");
                     //IWorkspace pWks = ZtGeo.AeUtils.WorkspaceUtils.OpenSdeWorkspace("localhost",
                     //                                                                "sde:oracle11g:localhost/orcl",
                     //                                                                "BDC_DJGL",
                     //                                                                "BDC_DJGL",
                     //                                                                "SDE.DEFAULT");
 
-                    //IWorkspace pWks = ZtGeo.AeUtils.WorkspaceUtils.OpenSdeWorkspace("172.18.101.88",
-                    //                                                                "sde:oracle11g:172.18.101.88/orcl",
-                    //                                                                "TEST_BDCDJ",
-                    //                                                                "TEST_BDCDJApr_2006",
-                    //                                                                "SDE.DEFAULT");
+                    IWorkspace pWks = ZtGeo.AeUtils.WorkspaceUtils.OpenSdeWorkspace("172.18.101.88",
+                                                                                    "sde:oracle11g:172.18.101.88/orcl",
+                                                                                    "TEST_BDCDJ2",
+                                                                                    "TEST_BDCDJ2Apr_2006",
+                                                                                    "SDE.DEFAULT");
 
 
                     //IWorkspace pWks = ZtGeo.AeUtils.WorkspaceUtils.CreateLocalWorkspace(@"H:\WorkFiles\ZTGEO\江苏地籍数据库建设项目\测试汇交包数据\DjhjPrj\DjhjProject\GPTest.gdb");
@@ -61,8 +61,8 @@ namespace ConsoleApp2
 
                     IFeatureClass pFeaCls = ZtGeo.AeUtils.WorkspaceUtils.GetFeatureClass(pWks, "JTTDSYQ_2024_BF");
 
-                    DeleteByGP(pWks, pFeaCls, "QXDM='320581'");
-                    DeleteByITable(pFeaCls, "320382");
+                    DeleteByGP(pWks, pFeaCls, "1=1");
+                    //DeleteByITable(pFeaCls, "1=1");
                     //DeleteBySQL(pWks, pFeaCls, sWhereClause);
                     //ExcuteDeleteByFea(pFeaCls, sWhereClause);
                 }
@@ -96,8 +96,8 @@ namespace ConsoleApp2
                 string fullPath = sWksFullPath + @"\" + ZtGeo.AeUtils.FeatureClassUtils.GetPureName((pFeaCls as IDataset).Name);
                 // 或者: string fullPath = sdeFile + "\\" + featureClass;
 
-                string toolboxPath = @"H:\WorkFiles\ZTGEO\GPTools\MyOwnTools.tbx";
-                string pyFilePath = @"H:\WorkFiles\ZTGEO\GPTools\delete_fast_v2.py";
+                //string toolboxPath = @"H:\WorkFiles\ZTGEO\GPTools\MyOwnTools.tbx";
+                string pyFilePath = @"D:\Git\GitHub\Python_Codes\ArcGIS\arcpy\DeleteFeatures\delete_fast_v2.py";
                 Console.WriteLine("执行路径: " + fullPath);
                 //bool bSuccess = GeoprocessorCorrectUsage.ExecuteToolboxTool(fullPath, SQLExpression, toolboxPath, "DeleteFeaturesByCursor");
 
@@ -145,7 +145,7 @@ namespace ConsoleApp2
         //}
 
 
-        private static void DeleteByITable(IFeatureClass pFeaCls, string sQXDM)
+        private static void DeleteByITable(IFeatureClass pFeaCls, string SQLExpress)
         {
             try
             {
@@ -153,7 +153,8 @@ namespace ConsoleApp2
                 ZtGeo.CommonUtils.LogWriter.WriteLog(DeleteTableUtils.LOG, "--------------------------------------------开始删除--------------------------------------------");
                 Console.WriteLine("--------------------------------------------开始删除--------------------------------------------");
                 DeleteTableUtils deleteByITable = new DeleteTableUtils();
-                bool bIsSuccess = deleteByITable.DeleteFea(pFeaCls, sQXDM);
+                //bool bIsSuccess = deleteByITable.DeleteFea(pFeaCls, sQXDM);
+                bool bIsSuccess = deleteByITable.DeleteAllFea(pFeaCls, SQLExpress);
                 DateTime endTime = DateTime.Now;
                 TimeSpan timeSpan = endTime - startTime;
                 ZtGeo.CommonUtils.LogWriter.WriteLog(DeleteTableUtils.LOG, $"耗时：{timeSpan.Hours}:{timeSpan.Minutes}:{timeSpan.Seconds}");
